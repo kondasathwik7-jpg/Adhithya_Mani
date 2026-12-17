@@ -94,6 +94,29 @@ const suppliedPhotos = [
   "data:image/png;file_00000000939882118a8bbd77c86752eb.png
   "data:image/png;file_00000000c7b8821185f756bf06e3bd89.png
 
+<div class="gallery">
+  <img src="photos/sherkhan-sathwik-banner.jpg" alt="sherkhan-sathwik-banner">
+  <img src="photos/fighter-mani-banner.jpg" alt="fighter-mani-banner">
+  <img src="photos/photo3.jpg" alt="Photo 3">
+  <img src="photos/photo4.jpg" alt="Photo 4">
+  <img src="photos/photo5.jpg" alt="Photo 5">
+  <img src="photos/photo6.jpg" alt="Photo 6">
+</div>
+
+<style>
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+</style>
+
 
   
   "images/sherkhan-sathwik-banner.png", 
